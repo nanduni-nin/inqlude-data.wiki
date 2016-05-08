@@ -4,6 +4,8 @@
 
 Qt libraries are updated very often. So whenever you find any new update on a Qt library, you are always welcome to contribute those new information to [inqlude-data](https://github.com/cornelius/inqlude-data), the independent Qt library archive. This guide would help you find the latest stable release of a particular Qt library.
 
+-
+
 ###Finding the latest stable release of a Qt library
 It would be quite challenging to find the actual stable release of a particular library. Some libraries have no releases and they exist as repositories in the relevant version controlling system, whereas some projects of Qt libraries are updated and new versions are released often.  Those kind of libraries often have stable releases which come with some release process, testing, release notes and announcement. The libraries which have not released anything yet are marked as unstable in Inqlude and they only use the generic manifest. The libraries which have releases consist of a release manifest for each release.
 
@@ -29,27 +31,30 @@ Once you find a new release or any new information about a Qt library, you are a
 
 Inqlude uses manifest files to capture meta data of Qt libraries for further inspection and processing. The meta data is stored as JSON formatted files in the file system. See the [specification of the manifest format]() to understand the structure of a manifest file. 
 
+-
+
 ###Steps for sending a patch for a new release of a Qt library
 1. Fork the repository of [inqlude-data](https://github.com/cornelius/inqlude-data).
 
 2. Clone the inqlude-data repository to your local machine somewhere. Each library represented in the Inqlude system has its own sub-directory in the manifest directory. The name of the sub-directory is the name of the library. Navigate into the sub directory that you want to create a new manifest file. 
 
-3. Each version of the library has its own manifest file in the library sub-directory. The name of the manifest file is of the format:***<name>.<release_date>.manifest***
+3. Each version of the library has its own manifest file in the library sub-directory. <br />
+The name of the manifest file is of the format: _[name].[release_date].manifest_.
 The name and release_date parts have to be identical to the corresponding attributes stored in the manifest file with the same names. Name the manifest file accordingly.
 
 4. Follow the specification of the manifest format to create the manifest file.You could add following attributes to the manifest file.
-- **schema** : The schema comes in three flavours: "generic", "release", and "proprietary-release" 
-- **name** : Name of the library as a lower-case string with only alphanumeric characters
-- **release_date** : Date, when the version was released
-- **version** : Version of the release
-- **summary** : One-line summary describing the library
-- **urls** : List of URLs relevant to the library
-- **licenses** : List of licenses under which the library can be used
-- **description** : Full description of the library
-- **authors** : List of authors
-- **maturity** : Maturity of the release comes in three flavours: "stable", "beta" or "alpha".
-- **platforms** : List of supported platforms
-- packages : List of packages of the release
+**schema** : The schema comes in three flavours: "generic", "release", and "proprietary-release" <br />
+**name** : Name of the library as a lower-case string with only alphanumeric characters<br />
+**release_date** : Date, when the version was released<br />
+**version** : Version of the release<br />
+**summary** : One-line summary describing the library<br />
+**urls** : List of URLs relevant to the library<br />
+**licenses** : List of licenses under which the library can be used<br />
+**description** : Full description of the library<br />
+**authors** : List of authors<br />
+**maturity** : Maturity of the release comes in three flavours: "stable", "beta" or "alpha"<br />
+**platforms** : List of supported platforms<br />
+**packages** : List of packages of the release<br />
 
 5. Create the manifest file as described above. Then commit the changes and create a pull request.
 
