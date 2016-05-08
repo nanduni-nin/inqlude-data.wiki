@@ -13,17 +13,18 @@ Visit [https://inqlude.org](https://inqlude.org/) and navigate in to the web pag
 
 In most cases, you could find the latest stable release of a library via the home page of that particular library. The home page of a library depends on the project and it could be anything listed below.
 
-1. **GitHub** : There are projects which use GitHub and their releases are shown in the release page on GitHub project. For eg: Injeqt library has its releases displayed on its release page at [https://github.com/vogel/injeqt/releases](https://github.com/vogel/injeqt/releases). You could easily find the latest stable release there. 
+1. **GitHub** : There are projects which use GitHub and their releases are shown in the release page on GitHub project. For eg: Injeqt library has its releases displayed on its [release page](https://github.com/vogel/injeqt/releases). You could easily find the latest stable release there. 
 
 2. **GitLab** : There are projects which use GitLab. You could find the releases of a specific Qt library project via its project page. For eg: Qdatacube library has its latest version displayed on its Overview page. Other than that, GitLab 8.2 now supports releases as in GitHub too.
 
 3. **SourceForge** : There are some projects on SourceForge that have a release page. Some have patches. You could easily find the latest stable release there. 
 
-4. **Bitbucket** : There are some projects on Bitbucket. You could find the latest stable release from Tags section under Overview page. For eg: Qdatacube library has its latest version displayed on its Overview page. Other than that, GitLab 8.2 now supports releases as in GitHub too.
+4. **Bitbucket** : There are some projects on Bitbucket. You could find the latest stable release from Tags section under Overview page. For eg: qjsonrpc library has its releases defined under different tags on its Overview page. GitLab 8.2 now supports releases as in GitHub too.
 
-5. **Project home page** : There are some projects of qt libraries that announce releases on their specific home pages. You could easily find the latest stable release from the corresponding home page. Home pages of some projects have a separate section for 'News' which announces new releases. Not only that, some projects have API documentations which indicates about their new releases. 
+5. **Project home page** : There are some projects of qt libraries that announce releases on their specific home pages. You could easily find the latest stable release from the corresponding home page. Home pages of some projects have a separate section for 'News' which announces new releases. For eg: Qtav library announces all its releases on its [home page](http://www.qtav.org/) under News section.
+Not only that, some projects have API documentations which indicates about their new releases. 
 
-6. **Forums** : There are some projects that announce their releases on different types of forums like Google group, qhimm.com, Qt forum etc. Information about new releases are announced on these forums. 
+6. **Forums** : There are some projects that announce their releases on different types of forums like Google group, Qt forum or project specific forum. Information about new releases are announced on these forums. For eg: ff7tk announces its releases on [Qhimm.com Forums](http://forums.qhimm.com/index.php?topic=12938.msg184462).
 
 Links to the above mentioned sources of different types of qt libraries are indicated in the Inqlude web page of the particular library. You can try out sources and home page links to find the latest stable release of a particular Qt library. Inqlude also includes additional information on libraries such as descriptions of library, urls to specific pages of the library, licenses and platfroms. You could update any kind of data in the manifest file. 
 
