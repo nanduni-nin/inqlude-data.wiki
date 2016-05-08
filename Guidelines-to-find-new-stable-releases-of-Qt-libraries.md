@@ -42,7 +42,7 @@ Inqlude uses manifest files to capture meta data of Qt libraries for further ins
 The name of the manifest file is of the format: _[name].[release_date].manifest_.
 The name and release_date parts have to be identical to the corresponding attributes stored in the manifest file with the same names. Name the manifest file accordingly.
 
-4. Follow the specification of the manifest format to create the manifest file.You could add following attributes to the manifest file.
+4. Follow the specification of the manifest format to create the manifest file.You could add following attributes to the manifest file.<br />
 **schema** : The schema comes in three flavours: "generic", "release", and "proprietary-release" <br />
 **name** : Name of the library as a lower-case string with only alphanumeric characters<br />
 **release_date** : Date, when the version was released<br />
