@@ -21,12 +21,12 @@ In most cases, you could find the latest stable release of a library via the hom
 
 4. **Bitbucket** : There are some projects on Bitbucket. You could find the latest stable release from Tags section under Overview page. For eg: qjsonrpc library has its releases defined under different tags on its Overview page. GitLab 8.2 now supports releases as in GitHub too.
 
-5. **Project home page** : There are some projects of qt libraries that announce releases on their specific home pages. You could easily find the latest stable release from the corresponding home page. Home pages of some projects have a separate section for 'News' which announces new releases. For eg: Qtav library announces all its releases on its [home page](http://www.qtav.org/) under News section.
+5. **Project home page** : There are some projects of Qt libraries that announce releases on their specific home pages. You could easily find the latest stable release from the corresponding home page. Home pages of some projects have a separate section for 'News' which announces new releases. For eg: Qtav library announces all its releases on its [home page](http://www.qtav.org/) under News section.
 Not only that, some projects have API documentations which indicates about their new releases. 
 
 6. **Forums** : There are some projects that announce their releases on different types of forums like Google group, Qt forum or project specific forum. Information about new releases are announced on these forums. For eg: ff7tk announces its releases on [Qhimm.com Forums](http://forums.qhimm.com/index.php?topic=12938.msg184462).
 
-Links to the above mentioned sources of different types of qt libraries are indicated in the Inqlude web page of the particular library. You can try out sources and home page links to find the latest stable release of a particular Qt library. Inqlude also includes additional information on libraries such as descriptions of library, urls to specific pages of the library, licenses and platfroms. You could update any kind of data in the manifest file. 
+Links to the above mentioned sources of different types of Qt libraries are indicated in the Inqlude web page of the particular library. You can try out sources and home page links to find the latest stable release of a particular Qt library. Inqlude also includes additional information on libraries such as descriptions of library, urls to specific pages of the library, licenses and platfroms. You could update any kind of data in the manifest file. 
 
 Once you find a new release or any new information about a Qt library, you are always very welcome to contribute a new patch of the relevant manifest file for inqlude-data library archive. The easiest way of sending a patch for the inqlude-data repository is to create a manifest file and submit it as a pull request.
 
@@ -34,7 +34,7 @@ Inqlude uses manifest files to capture meta data of Qt libraries for further ins
 
 -
 
-###Steps for sending a patch for a new release of a Qt library
+###Steps of sending a patch for a new release of a Qt library
 1. Fork the repository of [inqlude-data](https://github.com/cornelius/inqlude-data).
 
 2. Clone the inqlude-data repository to your local machine somewhere. Each library represented in the Inqlude system has its own sub-directory in the manifest directory. The name of the sub-directory is the name of the library. Navigate into the sub directory that you want to create a new manifest file. 
