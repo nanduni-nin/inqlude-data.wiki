@@ -21,7 +21,7 @@ In most cases, you could find the latest stable release of a library via the hom
 
 6. **Forums** : There are some projects that announce their releases on different types of forums like Google group, Qt forum or project specific forums. For eg: ff7tk announces its releases on [Qhimm.com Forums](http://forums.qhimm.com/index.php?topic=12938.msg184462).
 
-**Once you find a new release or any new information about a Qt library, you are always very welcome to contribute a new patch of the relevant manifest file for inqlude-data library archive. The easiest way of sending a patch for the inqlude-data repository is to create a manifest file and submit it as a pull request.**
+**Once you find a new release or any new information about a Qt library, you are always welcome to contribute a new patch of the relevant manifest file for inqlude-data library archive. The easiest way of sending a patch for the inqlude-data repository is to create a manifest file and submit it as a pull request.**
 
 Inqlude uses manifest files to capture meta data of Qt libraries for further inspection and processing. The meta data is stored as JSON formatted files in the file system. See the [specification of the manifest format]() to understand the structure of a manifest file. 
 
